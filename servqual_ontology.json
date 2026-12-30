@@ -1,0 +1,52 @@
+{
+  "framework": "SERVQUAL (Parasuraman, Zeithaml, & Berry, 1988) adapted for Airport Service Quality (ASQ)",
+  "dimensions": {
+    "tangibles": {
+      "label": "Tangibles (유형성)",
+      "description": "Physical facilities, cleanliness, seating, Wi-Fi, signage, lounges, food & shopping.",
+      "keywords": [
+        "clean", "dirty", "filthy", "toilet", "restroom", "bathroom", "washroom",
+        "seat", "seating", "chair", "bench", "wifi", "wi-fi", "internet",
+        "lounge", "sign", "signs", "signage", "food", "restaurant", "cafe",
+        "shop", "shopping", "duty free", "terminal", "modern", "old", "crowded", "air conditioning"
+      ]
+    },
+    "reliability": {
+      "label": "Reliability (신뢰성)",
+      "description": "Consistency and accuracy of core airport processes: queuing, security, immigration, baggage, connections.",
+      "keywords": [
+        "queue", "queues", "queuing", "line", "lines", "wait", "waiting",
+        "baggage", "luggage", "bag", "bags", "carousel", "lost",
+        "immigration", "customs", "passport", "security", "tsa", "delay", "delayed",
+        "missed", "connection", "transfer", "on time", "punctual"
+      ]
+    },
+    "responsiveness": {
+      "label": "Responsiveness (응답성)",
+      "description": "Willingness and speed to help passengers, resolve bottlenecks, and communicate updates.",
+      "keywords": [
+        "fast", "quick", "quickly", "efficient", "efficiency", "slow", "sluggish",
+        "respond", "response", "announcement", "announced", "info", "information",
+        "rebook", "chaos", "chaotic", "disorganized", "organized", "lane", "lanes", "prompt"
+      ]
+    },
+    "assurance": {
+      "label": "Assurance (확신성)",
+      "description": "Staff courtesy, professionalism, competence, and perceived safety/security.",
+      "keywords": [
+        "staff", "employee", "employees", "officer", "officers", "agent", "agents", "crew",
+        "polite", "friendly", "rude", "unfriendly", "arrogant", "attitude",
+        "professional", "unprofessional", "safe", "safety", "helpful", "unhelpful"
+      ]
+    },
+    "empathy": {
+      "label": "Empathy (공감성)",
+      "description": "Individualized care and accessibility for elderly, disabled, families, and international travelers.",
+      "keywords": [
+        "wheelchair", "disabled", "disability", "elderly", "senior", "family", "kids", "child",
+        "baby", "stroller", "language", "english", "smile", "smiled", "care", "caring",
+        "accommodating", "comfortable", "stressful", "welcoming", "kind", "assist", "assistance"
+      ]
+    }
+  }
+}

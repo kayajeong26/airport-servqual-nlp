@@ -1,0 +1,167 @@
+[
+  {
+    "airport_name": "singapore-changi-airport",
+    "title": "Singapore Changi Airport customer review",
+    "tangibles_score": 5.0,
+    "reliability_score": 4.0,
+    "responsiveness_score": 4.0,
+    "assurance_score": 4.0,
+    "empathy_score": 3.0,
+    "primary_pain_point": "minor litter seen in the terminal",
+    "reasoning": "The reviewer praised the visual appeal, cleanliness of the toilets, ease of shopping, and food quality (Tangibles), short immigration queues (Responsiveness), overall smooth and reliable process (Reliability), and had an overall great experience, though minor litter was noted."
+  },
+  {
+    "airport_name": "singapore-changi-airport",
+    "title": "Singapore Changi Airport customer review",
+    "tangibles_score": 5.0,
+    "reliability_score": 5.0,
+    "responsiveness_score": 5.0,
+    "assurance_score": 5.0,
+    "empathy_score": 5.0,
+    "primary_pain_point": "None",
+    "reasoning": "The review is overwhelmingly positive across all SERVQUAL dimensions. Tangibles are praised for being clean, spacious, well-maintained, and having green spaces and amenities. Reliability is highlighted through efficient baggage services. Responsiveness and Assurance are demonstrated by polite, approachable staff. Empathy is reflected in the thoughtful passenger-centric amenities provided during transit."
+  },
+  {
+    "airport_name": "singapore-changi-airport",
+    "title": "Singapore Changi Airport customer review",
+    "tangibles_score": 3.0,
+    "reliability_score": 2.0,
+    "responsiveness_score": 2.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Rudeness and lack of clear justification from airport police and gate staff regarding plane spotting and photography.",
+    "reasoning": "Tangibles are neutral as airport facilities are not the main issue. Reliability and responsiveness suffer because staff were unhelpful or uncommunicative about rules. Assurance is very low due to aggressive threats of confiscation and jail without clear reasons. Empathy is very low as staff showed no understanding or care, rudely shouting at and threatening the passenger."
+  },
+  {
+    "airport_name": "london-heathrow-airport",
+    "title": "London Heathrow Airport customer review",
+    "tangibles_score": 4.0,
+    "reliability_score": 3.0,
+    "responsiveness_score": 3.0,
+    "assurance_score": 4.0,
+    "empathy_score": 3.0,
+    "primary_pain_point": "bottlenecks and long wait times for shuttle trains and passport control during peak morning arrivals",
+    "reasoning": "Tangibles score is 4.0 due to clear signage, convenient vending machines, and shops. Reliability score is 3.0 as bags came quickly, but there were heavy bottlenecks and full trains. Responsiveness score is 3.0 because staff fixed the visa stamping error with minimal fuss, but the VAT refund office layout was inconvenient. Assurance score is 4.0 due to the courteous and polite immigration officer. Empathy score is 3.0 as it was a neutral/not explicitly mentioned dimension beyond basic polite service."
+  },
+  {
+    "airport_name": "london-heathrow-airport",
+    "title": "London Heathrow Airport customer review",
+    "tangibles_score": 3.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Staff rudeness, unprofessionalism, and harassment",
+    "reasoning": "The reviewer experienced severe rudeness and unprofessional behavior from multiple staff members at Heathrow Airport when asking for assistance and waiting in line. Requests for help were denied, and a staff member actively harassed and lectured the traveler, indicating a complete failure in responsiveness, assurance, empathy, and reliability."
+  },
+  {
+    "airport_name": "london-heathrow-airport",
+    "title": "London Heathrow Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Poor terminal layout, malfunctioning self-service equipment, lack of signage and staff assistance, and rude staff.",
+    "reasoning": "Tangibles scored low due to the horrible building design and lack of signs. Reliability scored low because the self-service boarding pass scanners failed to register passengers correctly. Responsiveness scored low since no staff actively managed the confused crowds. Assurance scored low as the bad design and rude immigration officer undermined traveler confidence. Empathy scored lowest due to the unhelpful and rude staff interactions."
+  },
+  {
+    "airport_name": "los-angeles-lax-airport",
+    "title": "Los Angeles Lax Airport customer review",
+    "tangibles_score": 4.5,
+    "reliability_score": 3.5,
+    "responsiveness_score": 4.0,
+    "assurance_score": 4.0,
+    "empathy_score": 3.0,
+    "primary_pain_point": "Crowded and chaotic terminals",
+    "reasoning": "The reviewer highlights major improvements in tangibles such as clean and renovated terminals, modern equipment, and automatic kiosks. Responsiveness and assurance are noted positively through faster immigration processing and updated security procedures. Reliability is improved via functional technology and better organization, though lingering crowds and chaos keep it from a perfect score. Empathy is neutral as staff interaction is not a central focus of the review."
+  },
+  {
+    "airport_name": "los-angeles-lax-airport",
+    "title": "Los Angeles Lax Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 3.0,
+    "assurance_score": 3.0,
+    "empathy_score": 3.0,
+    "primary_pain_point": "Frequent flight delays, lack of seating, long lines, and overpriced food",
+    "reasoning": "The reviewer expresses intense dissatisfaction with tangible aspects such as awful facilities, terrible lines, insufficient seating, and overpriced food. Reliability is rated very poorly because flights have never once boarded on time and are currently delayed. Responsiveness, assurance, and empathy are not directly mentioned, so they receive neutral scores."
+  },
+  {
+    "airport_name": "los-angeles-lax-airport",
+    "title": "Los Angeles Lax Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Severe overcrowding, dirty facilities, and extremely long wait times.",
+    "reasoning": "The review expresses intense dissatisfaction across all dimensions. Tangibles are rated poorly due to dirty bathrooms and lack of kiosks. Reliability and responsiveness suffer from long lines and overcrowding. Assurance and empathy are also affected by the overall dysfunctional and overpriced experience."
+  },
+  {
+    "airport_name": "dubai-airport",
+    "title": "Dubai Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Unreliable and frustrating paid Wi-Fi service combined with excessive, time-wasting security screening for transit passengers causing long queues.",
+    "reasoning": "The reviewer expresses intense frustration across all SERVQUAL dimensions. Tangibles are impacted by poor Wi-Fi infrastructure and physical security queues. Reliability is severely compromised by the Wi-Fi failing after 5 minutes and paid sessions becoming unusable due to login loops. Responsiveness and Empathy are lacking due to the inability to properly use purchased internet and the burdensome 'security theater'. Assurance is undermined by confusing and obstructive security processes during transit."
+  },
+  {
+    "airport_name": "dubai-airport",
+    "title": "Dubai Airport customer review",
+    "tangibles_score": 2.0,
+    "reliability_score": 2.0,
+    "responsiveness_score": 3.0,
+    "assurance_score": 3.0,
+    "empathy_score": 2.0,
+    "primary_pain_point": "Severe overcrowding leading to a lack of seating, non-functional Wi-Fi, and limited facilities.",
+    "reasoning": "Tangibles score is low due to overcrowding, lack of seats, and broken Wi-Fi. Reliability is affected by the unstable internet connection. Responsiveness is neutral as staff were somewhat helpful. Assurance is neutral/not explicitly mentioned regarding safety and trust. Empathy is low because staff were described as not friendly, unapproachable, and unwilling to go the extra mile."
+  },
+  {
+    "airport_name": "dubai-airport",
+    "title": "Dubai Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 2.0,
+    "responsiveness_score": 2.0,
+    "assurance_score": 2.0,
+    "empathy_score": 2.0,
+    "primary_pain_point": "Extreme congestion, massive terminal sizes making transfers difficult with children, and poor facility cleanliness.",
+    "reasoning": "The reviewer highlights very negative experiences with physical infrastructure and cleanliness (Tangibles: 1.0), massive delays and unreliable transfer/customs times (Reliability: 2.0), difficult navigation and slow processes with little assistance (Responsiveness: 2.0), lack of smooth operations causing stress for families (Assurance: 2.0), and a general lack of traveler-friendly accommodation for families (Empathy: 2.0)."
+  },
+  {
+    "airport_name": "paris-cdg-airport",
+    "title": "Paris CDG Airport customer review",
+    "tangibles_score": 1.5,
+    "reliability_score": 1.0,
+    "responsiveness_score": 2.0,
+    "assurance_score": 2.0,
+    "empathy_score": 2.5,
+    "primary_pain_point": "Extremely long queues, severe overcrowding, and woefully inadequate signage causing navigation difficulties between terminals.",
+    "reasoning": "Tangibles score is low due to outdated facilities and inadequate signage. Reliability is heavily penalized because the airport and airline setup cause chaotic transit and massive queues. Responsiveness and assurance are poor due to unhelpful or misleading advice from staff and difficult navigation. Empathy is low as the passenger felt neglected by the overwhelming passenger volume and poor infrastructure."
+  },
+  {
+    "airport_name": "paris-cdg-airport",
+    "title": "Paris CDG Airport customer review",
+    "tangibles_score": 3.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 2.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Slow passport control and chaotic check-in causing severe time constraints",
+    "reasoning": "The reviewer describes a chaotic and extremely slow process at check-in and passport control, indicating poor reliability and responsiveness. Assurance is low because the process was nearly too slow to make the flight, and empathy/staff care is inherently low given the frustrating, stressful experience with no mentioned assistance. Tangibles are neutral as no specific physical facilities were praised or criticized beyond the general chaos."
+  },
+  {
+    "airport_name": "paris-cdg-airport",
+    "title": "Paris CDG Airport customer review",
+    "tangibles_score": 1.0,
+    "reliability_score": 1.0,
+    "responsiveness_score": 1.0,
+    "assurance_score": 1.0,
+    "empathy_score": 1.0,
+    "primary_pain_point": "Rude security staff and lack of signposting/facilities",
+    "reasoning": "Tangibles score is low due to lack of signposting and facilities. Reliability is low due to missing staff in the bag checking area. Responsiveness is poor as staff are unhelpful. Assurance and empathy are very low due to unfriendly, rude, and ignorant security staff who mocked passengers in French."
+  }
+]
